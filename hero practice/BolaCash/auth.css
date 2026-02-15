@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: url("../images/recycle-bg.png");
+    background-size: 250px;
+    background-repeat: repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.wrapper {
+    width: 90%;
+    max-width: 950px;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.left-box {
+    width: 50%;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 10px;
+}
+
+.left-box img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.left-box h2 {
+    margin: 15px 0 8px;
+    font-size: 26px;
+}
+
+.left-box p {
+    font-size: 15px;
+    padding: 0 20px;
+    margin-bottom: 18px;
+}
+
+.left-box button {
+    padding: 10px 28px;
+    background: #0b751c;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.form-box {
+    width: 50%;
+    background: #fff;
+    border-radius: 12px;
+    padding: 35px;
+}
+
+.form-box h2 {
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.form-box p {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+form input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #999;
+    border-radius: 6px;
+}
+
+form button {
+    width: 100%;
+    padding: 12px;
+    background: #0b751c;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+@media (max-width: 850px) {
+    .wrapper {
+        flex-direction: column;
+        max-width: 500px;
+    }
+
+    .left-box,
+    .form-box {
+        width: 100%;
+    }
+}
